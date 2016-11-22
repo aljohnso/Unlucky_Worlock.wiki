@@ -5,7 +5,7 @@ with the basic structure being
 
 `├───bin`
 
-`├───bookshelf`
+`├───POA
 
 `│   │   __init__.py`
 
