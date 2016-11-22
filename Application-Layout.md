@@ -1,28 +1,28 @@
 We are fallowing the blue print give at http://damyanon.net/flask-series-structure/
 
 with the basic structure being 
-│   run.py
+`│   run.py`
 
-├───bin
+`├───bin`
 
-├───bookshelf
+`├───bookshelf`
 
-│   │   __init__.py
+`│   │   __init__.py`
 
-│   ├───admin
+`│   ├───admin`
 
-│   │       controllers.py
+`│   │       controllers.py`
 
-│   │       __init__.py
+`│   │       __init__.py`
 
-│   └───main
+`│   └───main`
 
-│           controllers.py
+`│           controllers.py`
 
-│           __init__.py
+`│           __init__.py`
 
-├───docs
+`├───docs`
 
-└───tests
+`└───tests`
 
-__init__.py
+`__init__.py`
